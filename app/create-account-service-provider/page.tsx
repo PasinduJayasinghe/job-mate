@@ -4,22 +4,6 @@ import Link from 'next/link';
 export default function CreateAccountServiceProvider() {
   return (
     <div className="min-h-screen bg-gray-50">
-      {/* Custom Header for this page */}
-      <nav className="bg-[#00a651] px-6 py-3 flex justify-between items-center shadow-md">
-        <Link href="/" className="flex items-center bg-white px-3 py-1 rounded shadow-sm">
-           <div className="flex items-center gap-1">
-              <span className="text-[#00a651] font-bold text-2xl tracking-tight">
-                JobMate
-              </span>
-           </div>
-        </Link>
-        <div>
-            <button className="bg-[#00a651] border-2 border-[#ffc107] text-white font-bold px-6 py-2 rounded shadow-sm text-lg">
-                Service Provider Registration
-            </button>
-        </div>
-      </nav>
-
       <div className="p-4 md:p-8 flex justify-center">
         <div className="w-full max-w-7xl bg-[#f5f5f5] rounded-[3rem] border border-[#00a651] p-8 md:p-12 shadow-sm min-h-[80vh] relative">
             
